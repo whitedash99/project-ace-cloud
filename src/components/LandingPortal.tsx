@@ -26,7 +26,7 @@ import {
 } from "@/lib/automations-catalog";
 
 const DIRECT_WINDOWS_EXE_URL =
-  "https://github.com/whitedash99/project-ace/releases/latest/download/Project-ACE_0.1.0_x64-setup.exe";
+  "https://github.com/whitedash99/project-ace-cloud/releases/latest/download/Project-ACE_0.1.0_x64-setup.exe";
 
 interface ReleaseInfo {
   source: "github" | "fallback";
@@ -61,7 +61,7 @@ export function LandingPortal() {
     notes:
       "Aura Prism Windows Desktop Agent • 20 Golden Automations • Offline + Cloud Hybrid Brain • Cross-Device Mobile Companion sync.",
     publishedAt: null,
-    releaseUrl: "https://github.com/whitedash99/project-ace/releases",
+    releaseUrl: "https://github.com/whitedash99/project-ace-cloud/releases",
     downloadUrl: DIRECT_WINDOWS_EXE_URL,
     sizeBytes: null,
   });
